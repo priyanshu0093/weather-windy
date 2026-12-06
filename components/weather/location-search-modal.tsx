@@ -140,7 +140,6 @@ export function LocationSearchModal() {
 
   const handleSelect = (loc: WeatherLocation) => {
     setActiveLocation(loc);
-    addFavoriteLocation(loc);
     setIsSearchOpen(false);
     setSearchQuery("");
   };

@@ -111,7 +111,7 @@ export const useWeatherStore = create<WeatherState>()(
           homeLocation: location,
           activeLocation: location ?? state.activeLocation,
         })),
-      favoriteLocations: DEFAULT_LOCATIONS,
+      favoriteLocations: [],
       addFavoriteLocation: (location) =>
         set((state) => ({
           favoriteLocations: state.favoriteLocations.some((l) => l.id === location.id)
