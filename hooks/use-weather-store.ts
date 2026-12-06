@@ -38,6 +38,17 @@ interface WeatherState {
 // Default benchmark locations
 export const DEFAULT_LOCATIONS: WeatherLocation[] = [
   {
+    id: "loc-indore",
+    name: "Indore",
+    region: "Madhya Pradesh",
+    country: "India",
+    lat: 22.7196,
+    lon: 75.8577,
+    elevation: 553,
+    timezone: "Asia/Kolkata",
+    isHyperlocalAvailable: true,
+  },
+  {
     id: "loc-zurich",
     name: "Zurich",
     region: "Zurich Canton",
